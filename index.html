@@ -1,0 +1,480 @@
+<!-- JapanHazardMap/docs/index.html -->
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NCJVNZMG"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Documentation &amp; Research Archive - コンビニで印刷できるデジタルハザードマップ | Japan
+      Hazard Map
+    </title>
+    <link rel="icon" href="../favicon.ico" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Japan Hazard Map" />
+    <meta property="og:image" content="https://japanhazardmap.github.io/app-icons/og-image.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="./assets/docs.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <a class="nav-back" href="https://japanhazardmap.github.io"
+          >← Japan Hazard Map ビュワーへ戻る</a
+        >
+        <h1>Documentation &amp; Research Archive</h1>
+        <p class="subtitle">
+          Background, Objectives &amp; Research Archive for Japan Hazard Map<br />
+          コンビニで印刷できるデジタルハザードマップ 開発の背景と目的・調査研究資料アーカイブ
+        </p>
+      </div>
+    </header>
+    <main>
+      <div class="container">
+        <!-- 開発の背景と目的（4つの柱） -->
+        <section>
+          <h2>Background &amp; Objectives / 開発の背景と目的（4つの柱）</h2>
+          <p class="lead">
+            Japan Hazard Map is designed to assist families, care professionals, and businesses in
+            creating actionable paper hazard maps for convenience-store printing without sending GPS
+            data to external servers.<br />
+            本サイト（Japan Hazard
+            Map）は、平時からの防災計画づくりと現場での即時確認を支えるため、以下の4つの目的を柱に開発されました。
+          </p>
+          <div class="card-list">
+            <!-- 1. 個別避難計画と事業継続計画（BCP） -->
+            <article class="card">
+              <div class="card-header">
+                <span class="badge">第1の柱・平時の計画策定支援</span>
+                <h3 class="card-title">
+                  1. 平時からの「個別避難計画」と「事業継続計画（BCP）」の策定支援
+                </h3>
+              </div>
+              <p class="card-en">
+                Assisting Individual Evacuation Plans (R=500m) for Vulnerable Residents &amp;
+                Business Continuity Plans (BCP, R=1km–3km)
+              </p>
+              <p class="card-desc">
+                高齢者・障がい者等の要配慮者の<strong>「個別避難計画」</strong>（半径500m・自宅周辺の生活圏）から、被害想定区域周辺の事業所・店舗・福祉施設の<strong>「事業継続計画（BCP）」</strong>（半径1km〜3km・浸水深や緊急輸送道路、2階への垂直避難の要否確認）まで、位置情報を外部サーバーへ一切送信せずブラウザ完結でA3実寸PDF化し策定・掲示を強力にアシストします。
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="../dl/">💾 現在地PDF即保存（500m〜3km対応）を開く</a>
+              </div>
+            </article>
+
+            <!-- 2. 行動範囲に合わせた見やすい縮尺 -->
+            <article class="card">
+              <div class="card-header">
+                <span class="badge">第2の柱・市境横断＆実寸印刷</span>
+                <h3 class="card-title">
+                  2. 行動範囲に合わせた見やすい縮尺と市境・県境を越えたシームレス作成
+                </h3>
+              </div>
+              <p class="card-en">
+                Custom Scaling for Walking/Commuting Ranges Across 1,892 Municipal Boundaries
+              </p>
+              <p class="card-desc">
+                自治体配布の全県・全市単位のハザードマップは自宅や事業所周辺が小さく表示されがちで、市境・県境付近では隣接自治体の情報が途切れる課題があります。全国1,892市区町村のデータを統合し、徒歩・車椅子での生活圏や事業所の周辺圏に合わせた見やすい縮尺（A3/A4/B5・縦横6種）で切り出して全国のコンビニマルチコピー機で即印刷できます。
+              </p>
+            </article>
+            <!-- 3. 自衛官の負担軽減と国防への貢献 -->
+            <article class="card">
+              <div class="card-header">
+                <span class="badge">第3の柱・危機管理と安全保障</span>
+                <h3 class="card-title">
+                  3. 災害派遣における自衛官の負担軽減と国防・危機管理への貢献
+                </h3>
+              </div>
+              <p class="card-en">
+                Easing Self-Defense Forces (SDF) Disaster-Relief Burden &amp; Strengthening National
+                Crisis Readiness
+              </p>
+              <p class="card-desc">
+                災害発生頻度の増加と厳しさを増す国際安全保障環境を見据え、平時から要配慮者や事業所が具体的な避難行動・初動計画を紙面で共有しておくことで、大規模災害時の逃げ遅れや孤立を防ぎます。一人ひとりの事前の備えが、災害派遣に出動する自衛官の救助活動の負担軽減や発災時の社会不安の煽動抑止につながり、日本の危機管理・国防に貢献することを目指しています。
+              </p>
+            </article>
+
+            <!-- 4. 避難所自体の被災リスク確認と開発の原点 -->
+            <article class="card">
+              <div class="card-header">
+                <span class="badge">第4の柱・2016年度卒業研究が原点</span>
+                <h3 class="card-title">
+                  4. 避難所自体の被災リスク確認と開発の原点（平成28年度 卒業研究）
+                </h3>
+              </div>
+              <p class="card-en">
+                Verifying Shelter Inundation/Landslide Risks &amp; Explicit Data Vintage/Source
+                Disclosure
+              </p>
+              <p class="card-desc">
+                「指定緊急避難場所・指定避難所そのものが洪水や土砂災害の想定区域内に位置するリスク」を数値化・可視化した平成28年度（2016年度）卒業研究を原点としています。避難施設（P20・国土地理院）や自然災害伝承碑と各種ハザードを重ね合わせ、印刷凡例に自動印字される原典機関名・基準年度とあわせて事前の安全性確認が可能です。
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="../catalog/sources.html"
+                  >📊 収録データ出典・基準年度一覧を見る</a
+                >
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 操作ガイド・出力サンプル（別ページへの導線）セクション -->
+        <section>
+          <h2>User Guide &amp; Samples / 操作ガイド・出力サンプル</h2>
+          <p class="lead">
+            Step-by-step visual guide for PC and smartphones, plus real convenience-store printable
+            A3 samples.<br />
+            初めての方でも迷わず使える操作手順図解と、実際に出力したA3印刷サンプルを公開しています。
+          </p>
+          <div class="card-list">
+            <article class="card">
+              <div class="card-header">
+                <span class="badge">PC版 9ステップ / スマホ版 11ステップ</span>
+                <h3 class="card-title">操作手順ビジュアルガイド（PC・スマートフォン対応）</h3>
+              </div>
+              <p class="card-en">
+                Step-by-Step Visual Guide for PC Browsers &amp; Smartphones (iOS Safari)
+              </p>
+              <p class="card-desc">
+                初めての方の3ステップ導入、用途別の範囲プリセット（500m / 1km / 2km /
+                3km）の選び方、個別避難計画・BCPでの活用例、および再ダウンロード用QRコード・パラメータからの再発行手順を図解しています。
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="./guide/">操作ガイドを開く（PC版・スマホ版）</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <span class="badge">R=500m &amp; R=3000m / A3縦・横 / 再DL用QR</span>
+                <h3 class="card-title">
+                  出力サンプル一覧（平野東住宅前バス停周辺・柏原市安堂駅周辺）
+                </h3>
+              </div>
+              <p class="card-en">
+                Convenience-Store Ready Digital Hazard Map Samples (R=500m &amp; R=3000m / A3
+                Portrait &amp; Landscape)
+              </p>
+              <p class="card-desc">
+                市境を横断する拡大マップ（平野東住宅前・R=500m
+                縦横）と複合災害・広域BCP向けマップ（柏原市安堂駅・R=3000m
+                縦横）の実物サンプル、およびブラウザ上で同じ地図を即座に再生成できるURL・QRコードを公開しています。
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="./samples/">出力サンプル一覧を開く</a>
+              </div>
+            </article>
+          </div>
+        </section>
+        <!-- 平成28年度 卒業研究アーカイブ -->
+        <section>
+          <h2>Reference Research / 開発の原点となった調査資料（平成28年度 卒業研究）</h2>
+          <p class="lead">
+            Archival PDFs from the FY2016 undergraduate thesis quantifying flood and landslide
+            exposure of designated evacuation shelters across 15 municipalities in Shiga
+            Prefecture.<br />
+            滋賀県内15市町の指定避難所・指定緊急避難場所を対象に、浸水想定区域および土砂災害リスク区域内の立地率を数値化した卒業研究資料です。
+          </p>
+          <div class="card-list">
+            <!-- 1. Full Thesis -->
+            <article class="card">
+              <div class="card-header">
+                <span class="badge">PDF・全37ページ</span>
+                <h3 class="card-title">
+                  避難所等の指定状況の数値化によるハザードマップの有効性の検討（本編）
+                </h3>
+              </div>
+              <p class="card-en">
+                Evaluation of Hazard Map Effectiveness by Quantifying Shelter Locations in Shiga
+                Prefecture (Full Thesis, FY2016)
+              </p>
+              <p class="card-desc">
+                滋賀県内15市町の指定避難所・緊急避難場所等を対象に、水害（浸水想定区域）および土砂災害リスク区域内の立地率を数値化し、自治体向けアンケート調査とあわせてハザードマップの課題と改善策を考察した卒業論文の本編です（大津市の集計表および全15市町の比較グラフを含む）。
+              </p>
+              <div class="card-actions">
+                <a
+                  class="btn"
+                  href="./research/shiga-hazardmap-shelter-study-2017.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  >PDFを開く（本編）</a
+                >
+                <span class="filename">research/shiga-hazardmap-shelter-study-2017.pdf</span>
+              </div>
+            </article>
+            <!-- 2. Appendix -->
+            <article class="card">
+              <div class="card-header">
+                <span class="badge">PDF・全22ページ</span>
+                <h3 class="card-title">
+                  避難所等の指定状況の数値化によるハザードマップの有効性の検討（別紙・市町別詳細集計表）
+                </h3>
+              </div>
+              <p class="card-en">
+                Municipal-Level Detailed Statistical Tables for 14 Municipalities in Shiga
+                Prefecture (Appendix, FY2016)
+              </p>
+              <p class="card-desc">
+                本編に掲載された大津市を除く調査対象14市町（彦根市・近江八幡市・草津市・守山市・栗東市・野洲市・湖南市・米原市・日野町・竜王町・愛荘町・甲良町・豊郷町・多賀町）について、施設区分別・災害対応種別ごとの水害・土砂災害リスク立地率をまとめた詳細集計表です。
+              </p>
+              <div class="card-actions">
+                <a
+                  class="btn"
+                  href="./research/shiga-hazardmap-shelter-appendix-2017.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  >PDFを開く（別紙）</a
+                >
+                <span class="filename">research/shiga-hazardmap-shelter-appendix-2017.pdf</span>
+              </div>
+            </article>
+            <!-- 3. Summary -->
+            <article class="card">
+              <div class="card-header">
+                <span class="badge">PDF・全1ページ</span>
+                <h3 class="card-title">
+                  避難所等の指定状況の数値化によるハザードマップの有効性の検討（研究要旨）
+                </h3>
+              </div>
+              <p class="card-en">Research Abstract / Summary (1-Page Overview, FY2016)</p>
+              <p class="card-desc">
+                研究の目的・調査手法・主な結果・考察および結論を1ページにまとめた概要版です。
+              </p>
+              <div class="card-actions">
+                <a
+                  class="btn"
+                  href="./research/shiga-hazardmap-shelter-summary-2017.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  >PDFを開く（要旨）</a
+                >
+                <span class="filename">research/shiga-hazardmap-shelter-summary-2017.pdf</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <h2>Acknowledgments / 謝辞</h2>
+          <p class="lead">
+            This work is dedicated to the memory of two late mentors whose encouragement and support
+            made it possible.<br />
+            本システムの開発にあたり、生前温かく見守り、励まし続けてくださった二人の恩師へ心より感謝と哀悼の意を表します。
+          </p>
+          <div class="card-list">
+            <!-- 故 杉原康弘 先生 -->
+            <article class="card">
+              <div class="card-header">
+                <span class="badge">恩師・研究支援</span>
+                <h3 class="card-title">故 杉原康弘 先生（The Late Mr. Yasuhiro Sugihara）</h3>
+              </div>
+              <p class="card-en">
+                Former member of the JGSDF 1st Airborne Brigade / Former President of the Keiji
+                Branch, All Japan Airborne Comrades Association（元陸上自衛隊 第1空挺団隊員 /
+                元全日本空挺同志会 京滋支部長）
+              </p>
+              <p class="card-desc">
+                He warmly encouraged my undergraduate research on hazard maps and evacuation
+                shelters until his passing during my senior year.<br />
+                大学在学中の卒業研究（ハザードマップと避難所立地に関する調査）の最中にご逝去されるまで、研究と志を温かく応援してくださいました。
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem">
+                <figure class="mentor-figure" style="margin: 0; max-width: 250px">
+                  <a
+                    href="./assets/sugihara-yasuhiro/2008-09-07_koyasan-fudoin-airborne.jpg"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <img
+                      src="./assets/sugihara-yasuhiro/2008-09-07_koyasan-fudoin-airborne.jpg"
+                      alt="平成20年9月7日 高野山不動院慰霊祭にて全日本空挺同志会 近畿連合会の横断幕・空挺旗とともに撮影された故 杉原康弘 先生と開発者"
+                      loading="lazy"
+                    />
+                  </a>
+                  <figcaption>
+                    平成20年（2008年）9月7日 高野山不動院慰霊祭にて「全日本空挺同志会
+                    近畿連合会」の横断幕・空挺旗とともに撮影（左：故 杉原康弘 先生、右：開発者）。
+                  </figcaption>
+                </figure>
+                <figure class="mentor-figure" style="margin: 0; max-width: 250px">
+                  <a
+                    href="./assets/sugihara-yasuhiro/2009-03-11_letter-from-sugihara.jpg"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <img
+                      src="./assets/sugihara-yasuhiro/2009-03-11_letter-from-sugihara.jpg"
+                      alt="平成21年3月11日消印の封書にて頂戴した故 杉原康弘 先生からのお手紙"
+                      loading="lazy"
+                    />
+                  </a>
+                  <figcaption>
+                    平成21年（2009年）3月11日消印の封書にて、上記記念写真とともに頂戴したお手紙。
+                  </figcaption>
+                </figure>
+                <figure class="mentor-figure" style="margin: 0; max-width: 250px">
+                  <a
+                    href="./assets/sugihara-yasuhiro/2009-10-24_shiga-celebration.jpg"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <img
+                      src="./assets/sugihara-yasuhiro/2009-10-24_shiga-celebration.jpg"
+                      alt="平成21年10月24日 天皇陛下御即位二十年をお祝いする滋賀県民の集いにて撮影された故 杉原康弘 先生と開発者"
+                      loading="lazy"
+                    />
+                  </a>
+                  <figcaption>
+                    平成21年（2009年）10月24日「天皇陛下御即位二十年をお祝いする滋賀県民の集い」（栗東芸術文化会館さきら）にて（左：杉原先生、右：開発者）。
+                  </figcaption>
+                </figure>
+                <figure class="mentor-figure" style="margin: 0; max-width: 250px">
+                  <a
+                    href="./assets/sugihara-yasuhiro/2013-01_new-years-card.jpg"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <img
+                      src="./assets/sugihara-yasuhiro/2013-01_new-years-card.jpg"
+                      alt="平成25年（2013年）全日本空挺同志会 京滋支部長 杉原康弘 先生からの年賀状"
+                      loading="lazy"
+                    />
+                  </a>
+                  <figcaption>
+                    平成25年（2013年）「全日本空挺同志会 京滋支部長 杉原康弘
+                    先生」より頂戴した年賀状。
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="card-actions" style="margin-top: 0.75rem">
+                <a
+                  class="btn"
+                  href="https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000000/785/no.576-13.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  >広報ひの 2008年7月号（日野町公式）</a
+                >
+                <a
+                  class="btn"
+                  href="./assets/sugihara-yasuhiro/2008-07_koho-hino-no576-13.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  >広報ひの 保存版PDF</a
+                >
+                <a
+                  class="btn"
+                  href="https://shigahochi.co.jp/articles/L2004-01-13-1"
+                  target="_blank"
+                  rel="noopener"
+                  >滋賀報知新聞 2004年1月13日号</a
+                >
+                <a
+                  class="btn"
+                  href="./assets/sugihara-yasuhiro/2004-01-13_shigahochi-newspaper.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  >滋賀報知新聞 保存版PDF</a
+                >
+              </div>
+            </article>
+            <!-- 故 西澤弘太郎 先生 -->
+            <article class="card">
+              <div class="card-header">
+                <span class="badge">恩師・継続支援</span>
+                <h3 class="card-title">故 西澤弘太郎 先生（The Late Dr. Kotaro Nishizawa）</h3>
+              </div>
+              <p class="card-en">
+                Former Director, Nishiumeda Kokoro to Karada no Clinic / Representative, Umeda
+                Vocational &amp; Employment Support Center Alpha（元
+                西梅田こころとからだのクリニック 院長 / 梅田職業就労センターアルファ 代表）
+              </p>
+              <p class="card-desc">
+                Through vocational support and ongoing encouragement after my graduation, he
+                continuously supported my social independence and my commitment to
+                disaster-prevention research.<br />
+                大学卒業後の就労支援や日々の温かい励ましを通じて、社会生活の自立とともに、防災研究や本システム構築への取り組みを支えてくださいました。
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem">
+                <figure class="mentor-figure" style="margin: 0; max-width: 240px">
+                  <a
+                    href="./assets/nishizawa-kotaro/2021-02-01_contract-record.jpg"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <img
+                      src="./assets/nishizawa-kotaro/2021-02-01_contract-record.jpg"
+                      alt="令和3年2月1日 梅田職業就労センターアルファ 代表者氏名 西澤弘太郎 先生との契約書記録"
+                      loading="lazy"
+                    />
+                  </a>
+                  <figcaption>
+                    令和3年（2021年）2月1日 契約書記録（梅田職業就労センターアルファ
+                    代表者氏名：西澤弘太郎 先生）
+                  </figcaption>
+                </figure>
+                <figure class="mentor-figure" style="margin: 0; max-width: 240px">
+                  <a
+                    href="./assets/nishizawa-kotaro/2022-01-14_flowers-osaka-station.jpg"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <img
+                      src="./assets/nishizawa-kotaro/2022-01-14_flowers-osaka-station.jpg"
+                      alt="令和4年1月14日 大阪駅にて手向けた献花の花束"
+                      loading="lazy"
+                    />
+                  </a>
+                  <figcaption>令和4年（2022年）1月14日 大阪駅にて手向けた献花の花束</figcaption>
+                </figure>
+                <figure class="mentor-figure" style="margin: 0; max-width: 240px">
+                  <a
+                    href="./assets/nishizawa-kotaro/2022-01-24_message-card.jpg"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <img
+                      src="./assets/nishizawa-kotaro/2022-01-24_message-card.jpg"
+                      alt="令和4年1月24日 ご尊父・西澤弘二様宛てに添えた感謝のメッセージ"
+                      loading="lazy"
+                    />
+                  </a>
+                  <figcaption>
+                    令和4年（2022年）1月24日 ご尊父・西澤弘二様宛てに添えた感謝のメッセージ
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="card-actions" style="margin-top: 0.75rem">
+                <a
+                  class="btn"
+                  href="https://www.instagram.com/p/CcdBnn0tDxX/?img_index=2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >関連記録（Instagram 投稿）</a
+                >
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <div class="container">
+        <p style="margin: 0 0 0.35rem">
+          <strong>Japan Hazard Map</strong> &mdash; <a href="../">公式サイト</a> /
+          <a href="https://kentakure.github.io/japanhazardmap/">ミラーサイト</a> /
+          <a href="https://github.com/JapanHazardMap/docs">GitHub Repository (docs)</a>
+        </p>
+        <p style="margin: 0">&copy; Kenta Tanaka (Kentakure) / Japan Hazard Map Initiative</p>
+      </div>
+    </footer>
+  </body>
+</html>

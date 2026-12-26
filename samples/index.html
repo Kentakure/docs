@@ -1,0 +1,363 @@
+<!-- JapanHazardMap/docs/samples/index.html -->
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NCJVNZMG"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Output Samples / 出力サンプル一覧 - コンビニで印刷できるデジタルハザードマップ | Japan Hazard
+      Map
+    </title>
+    <link rel="icon" href="../../favicon.ico" />
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Japan Hazard Map" />
+    <meta property="og:image" content="https://japanhazardmap.github.io/app-icons/og-image.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="../assets/docs.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="nav-back" href="../">← Documentation &amp; Archive へ戻る</a>
+        <h1>Output Samples / 出力サンプル一覧</h1>
+        <p class="subtitle">
+          Convenience-Store Printable A3 Hazard Map Samples (R=500m &amp; R=3000m)<br />
+          コンビニマルチコピー機でそのまま実寸印刷できるデジタルハザードマップ出力サンプル
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- サンプル1：平野東住宅前バス停周辺（R=500m） -->
+      <section>
+        <h2>
+          1. Municipal Border &amp; Local Evacuation /
+          市境横断・個別避難計画（平野東住宅前バス停周辺・R=500m）
+        </h2>
+        <p class="lead">
+          Cross-border A3 samples centered near Hirano-Higashi Jutaku-mae Bus Stop (Osaka City
+          Hirano Ward / Yao City border, R=500m). Compare A3 Portrait and Landscape layouts for
+          walking and wheelchair evacuation routes.<br />
+          大阪市平野区と八尾市の市境に位置する「平野東住宅前バス停」周辺（中心：<code
+            >34.618503, 135.561936</code
+          >／半径
+          500m）の出力サンプルです。要配慮者の個別避難計画や自宅周辺の徒歩・車椅子避難経路の確認において、縦長（A3P）と横長（A3L）の切り取り範囲の違いを比較できます。
+        </p>
+
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1rem;
+          "
+        >
+          <!-- A3 縦長 PNG -->
+          <article class="card" style="margin: 0">
+            <div class="card-header">
+              <span class="badge">A3 縦長 (A3P) / R=500m</span>
+              <h3 class="card-title">A3 縦長プレビュー（南北の避難経路確認向け）</h3>
+            </div>
+            <figure class="mentor-figure" style="margin: 0.5rem 0; max-width: none">
+              <a
+                href="./hirano-higashi-r500/JapanHazardMap_A3_P_r500.png"
+                target="_blank"
+                rel="noopener"
+              >
+                <img
+                  src="./hirano-higashi-r500/JapanHazardMap_A3_P_r500.png"
+                  alt="平野東住宅前バス停周辺 A3縦長 R=500m サンプル"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                南北方向に広く表示されるため、北側の福祉施設・避難場所方面への縦移動ルートを1枚で把握できます。
+              </figcaption>
+            </figure>
+            <div class="card-actions">
+              <a
+                class="btn"
+                href="./hirano-higashi-r500/JapanHazardMap_A3_P_r500.png"
+                target="_blank"
+                rel="noopener"
+                >PNG画像を開く</a
+              >
+              <a
+                class="btn"
+                href="../../dl/?lat=34.618503&amp;lng=135.561936&amp;S=A3P&amp;R=500&amp;fmt=pdf&amp;datasets=ALL"
+                target="_blank"
+                rel="noopener"
+                >ブラウザでA3縦PDFを再生成 ↗</a
+              >
+            </div>
+          </article>
+
+          <!-- A3 横長 3フォーマット -->
+          <article class="card" style="margin: 0">
+            <div class="card-header">
+              <span class="badge">A3 横長 (A3L) / R=500m / 既定プリセット</span>
+              <h3 class="card-title">A3 横長プレビュー（東西の河川・避難所網羅向け）</h3>
+            </div>
+            <figure class="mentor-figure" style="margin: 0.5rem 0; max-width: none">
+              <a
+                href="./hirano-higashi-r500/JapanHazardMap_A3_L_r500.jpg"
+                target="_blank"
+                rel="noopener"
+              >
+                <img
+                  src="./hirano-higashi-r500/JapanHazardMap_A3_L_r500.jpg"
+                  alt="平野東住宅前バス停周辺 A3横長 R=500m サンプル"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                東西方向に広く表示され、大阪市側の消防署・小学校から八尾市側の避難施設まで市境を越えて一覧できます。
+              </figcaption>
+            </figure>
+            <div class="card-actions">
+              <a
+                class="btn"
+                href="./hirano-higashi-r500/JapanHazardMap_A3_L_r500.pdf"
+                target="_blank"
+                rel="noopener"
+                >PDF版（印刷用）</a
+              >
+              <a
+                class="btn"
+                href="./hirano-higashi-r500/JapanHazardMap_A3_L_r500.png"
+                target="_blank"
+                rel="noopener"
+                >PNG版</a
+              >
+              <a
+                class="btn"
+                href="./hirano-higashi-r500/JapanHazardMap_A3_L_r500.jpg"
+                target="_blank"
+                rel="noopener"
+                >JPEG版</a
+              >
+            </div>
+          </article>
+        </div>
+
+        <!-- 平野東 R=500m 横長 QRコードカード -->
+        <article class="card">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem">
+            <a
+              href="./hirano-higashi-r500/qr_re-download_r500_A3L.png"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="./hirano-higashi-r500/qr_re-download_r500_A3L.png"
+                alt="平野東住宅前バス停周辺 A3横長 R=500m 再ダウンロードQRコード"
+                style="width: 120px; height: 120px; border: 1px solid #cbd5e1; border-radius: 6px"
+                loading="lazy"
+              />
+            </a>
+            <div style="flex: 1; min-width: 240px">
+              <h3 class="card-title" style="margin-bottom: 0.35rem">
+                再ダウンロード用QRコード（平野東住宅前・A3横長・R=500m）
+              </h3>
+              <p class="card-desc" style="margin-bottom: 0.5rem">
+                スマートフォンで読み取ると、同じ中心座標・半径500m・A3横長・代表全レイヤー構成のPDFがブラウザ上で即座に再発行されます。
+              </p>
+              <div class="card-actions">
+                <a
+                  class="btn"
+                  href="../../dl/?lat=34.618503&amp;lng=135.561936&amp;S=A3L&amp;R=500&amp;fmt=pdf&amp;datasets=ALL"
+                  target="_blank"
+                  rel="noopener"
+                  >ブラウザでA3横PDFを即時再生成 ↗</a
+                >
+                <a
+                  class="btn"
+                  href="./hirano-higashi-r500/qr_re-download_r500_A3L.png"
+                  target="_blank"
+                  rel="noopener"
+                  >QR画像（PNG）を開く</a
+                >
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+      <!-- サンプル2：柏原市・安堂駅周辺（R=3000m） -->
+      <section>
+        <h2>
+          2. Compound Disasters &amp; Wide-Area BCP /
+          複合災害・広域BCP（柏原市・安堂駅周辺・R=3000m）
+        </h2>
+        <p class="lead">
+          Wide-area A3 samples centered near Ando Station in Kashiwara City, Osaka (confluence of
+          Yamato and Ishikawa Rivers &amp; western foothills of Mt. Ikoma, R=3000m).<br />
+          大和川・石川の合流部と生駒山地西麓が隣接する大阪府柏原市・安堂駅周辺（中心：<code
+            >34.581217, 135.626024</code
+          >／半径
+          3,000m・四方6km）の広域サンプルです。河川の洪水浸水想定と山麓の土砂災害警戒区域・緊急輸送道路の接続状況を1枚に俯瞰でき、事業所BCPや広域避難・帰宅困難対策の比較に役立ちます。
+        </p>
+
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1rem;
+          "
+        >
+          <!-- A3 縦長 PNG -->
+          <article class="card" style="margin: 0">
+            <div class="card-header">
+              <span class="badge">A3 縦長 (A3P) / R=3000m</span>
+              <h3 class="card-title">A3 縦長プレビュー（石川・大和川南北流域の俯瞰向け）</h3>
+            </div>
+            <figure class="mentor-figure" style="margin: 0.5rem 0; max-width: none">
+              <a
+                href="./kashiwara-ando-r3000/JapanHazardMap_A3_P_r3000.png"
+                target="_blank"
+                rel="noopener"
+              >
+                <img
+                  src="./kashiwara-ando-r3000/JapanHazardMap_A3_P_r3000.png"
+                  alt="柏原市・安堂駅周辺 A3縦長 R=3000m サンプル"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                八尾市南部（北側）から藤井寺市・羽曳野市・太子町方面（南側）まで、石川・大和川の南北方向の浸水範囲と緊急輸送道路を広く収めています。
+              </figcaption>
+            </figure>
+            <div class="card-actions">
+              <a
+                class="btn"
+                href="./kashiwara-ando-r3000/JapanHazardMap_A3_P_r3000.png"
+                target="_blank"
+                rel="noopener"
+                >PNG画像を開く</a
+              >
+              <a
+                class="btn"
+                href="../../dl/?lat=34.581217&amp;lng=135.626024&amp;S=A3P&amp;R=3000&amp;fmt=pdf&amp;datasets=ALL"
+                target="_blank"
+                rel="noopener"
+                >ブラウザでA3縦PDFを再生成 ↗</a
+              >
+            </div>
+          </article>
+
+          <!-- A3 横長 3フォーマット -->
+          <article class="card" style="margin: 0">
+            <div class="card-header">
+              <span class="badge">A3 横長 (A3L) / R=3000m / 広域BCPプリセット</span>
+              <h3 class="card-title">
+                A3 横長プレビュー（平野部浸水＋生駒山地土砂災害の対比向け）
+              </h3>
+            </div>
+            <figure class="mentor-figure" style="margin: 0.5rem 0; max-width: none">
+              <a
+                href="./kashiwara-ando-r3000/JapanHazardMap_A3_L_r3000.jpg"
+                target="_blank"
+                rel="noopener"
+              >
+                <img
+                  src="./kashiwara-ando-r3000/JapanHazardMap_A3_L_r3000.jpg"
+                  alt="柏原市・安堂駅周辺 A3横長 R=3000m サンプル"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                西側（藤井寺市・羽曳野市）の河川浸水想定区域と東側（柏原市山麓・香芝市境）の土砂災害警戒区域を1枚で対比できます。
+              </figcaption>
+            </figure>
+            <div class="card-actions">
+              <a
+                class="btn"
+                href="./kashiwara-ando-r3000/JapanHazardMap_A3_L_r3000.pdf"
+                target="_blank"
+                rel="noopener"
+                >PDF版（印刷用）</a
+              >
+              <a
+                class="btn"
+                href="./kashiwara-ando-r3000/JapanHazardMap_A3_L_r3000.png"
+                target="_blank"
+                rel="noopener"
+                >PNG版</a
+              >
+              <a
+                class="btn"
+                href="./kashiwara-ando-r3000/JapanHazardMap_A3_L_r3000.jpg"
+                target="_blank"
+                rel="noopener"
+                >JPEG版</a
+              >
+            </div>
+          </article>
+        </div>
+
+        <!-- 柏原市・安堂駅 R=3000m 横長 QRコードカード -->
+        <article class="card">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem">
+            <a
+              href="./kashiwara-ando-r3000/qr_re-download_r3000_A3L.png"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="./kashiwara-ando-r3000/qr_re-download_r3000_A3L.png"
+                alt="柏原市・安堂駅周辺 A3横長 R=3000m 再ダウンロードQRコード"
+                style="width: 120px; height: 120px; border: 1px solid #cbd5e1; border-radius: 6px"
+                loading="lazy"
+              />
+            </a>
+            <div style="flex: 1; min-width: 240px">
+              <h3 class="card-title" style="margin-bottom: 0.35rem">
+                再ダウンロード用QRコード（柏原市・安堂駅周辺・A3横長・R=3000m）
+              </h3>
+              <p class="card-desc" style="margin-bottom: 0.5rem">
+                スマートフォンで読み取ると、同じ中心座標・半径3,000m・A3横長・代表全レイヤー構成のPDFがブラウザ上で即座に再発行されます。
+              </p>
+              <div class="card-actions">
+                <a
+                  class="btn"
+                  href="../../dl/?lat=34.581217&amp;lng=135.626024&amp;S=A3L&amp;R=3000&amp;fmt=pdf&amp;datasets=ALL"
+                  target="_blank"
+                  rel="noopener"
+                  >ブラウザでA3横PDFを即時再生成 ↗</a
+                >
+                <a
+                  class="btn"
+                  href="./kashiwara-ando-r3000/qr_re-download_r3000_A3L.png"
+                  target="_blank"
+                  rel="noopener"
+                  >QR画像（PNG）を開く</a
+                >
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p style="margin: 0 0 0.35rem">
+          <strong>Japan Hazard Map</strong> &mdash; <a href="../../">公式サイト</a> /
+          <a href="https://kentakure.github.io/japanhazardmap/">ミラーサイト</a> /
+          <a href="https://github.com/JapanHazardMap/docs">GitHub Repository (docs)</a>
+        </p>
+        <p style="margin: 0">&copy; Kenta Tanaka (Kentakure) / Japan Hazard Map Initiative</p>
+      </div>
+    </footer>
+  </body>
+</html>

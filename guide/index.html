@@ -1,0 +1,469 @@
+<!-- JapanHazardMap/docs/guide/index.html -->
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NCJVNZMG"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      User Guide / 操作ガイド - コンビニで印刷できるデジタルハザードマップ | Japan Hazard Map
+    </title>
+    <link rel="icon" href="../../favicon.ico" />
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Japan Hazard Map" />
+    <meta property="og:image" content="https://japanhazardmap.github.io/app-icons/og-image.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="../assets/docs.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="nav-back" href="../">← Documentation &amp; Archive へ戻る</a>
+        <h1>User Guide / 操作ガイド</h1>
+        <p class="subtitle">
+          Step-by-Step Visual Guide for PC &amp; Smartphone (Japan Hazard Map)<br />
+          コンビニで印刷できるデジタルハザードマップ 操作手順図解・活用ガイド
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- 初めての方の3ステップ導入＆用途別プリセット・活用ガイド -->
+      <section>
+        <h2>Quick Start &amp; Use Cases / 初めての方の3ステップ導入と活用ガイド</h2>
+        <p class="lead">
+          Follow three simple steps to create a convenience-store printable hazard map tailored to
+          Individual Evacuation Plans (R=500m) or Business Continuity Plans (BCP, R=1km–3km).<br />
+          初めての方でも迷わず使える3ステップの手順と、個別避難計画・事業継続計画（BCP）での範囲の選び方です。
+        </p>
+
+        <div class="card-list">
+          <!-- 3ステップ導入 -->
+          <article class="card">
+            <div class="card-header">
+              <span class="badge">はじめての方へ・基本の3ステップ</span>
+              <h3 class="card-title">3ステップで作成・コンビニ印刷</h3>
+            </div>
+            <ol style="margin: 0.5rem 0 0; padding-left: 1.35rem; font-size: 0.93rem">
+              <li style="margin-bottom: 0.45rem">
+                <strong>場所を選ぶ：</strong>上部メニューから都道府県・市区町村を選ぶか、「📍
+                現在地周辺（半径500m）を表示」で対象地点へ移動します。お急ぎの場合は上部メニューの<strong
+                  >「💾 現在地PDF即保存（範囲を選択）」</strong
+                >から用途別の半径を選ぶだけで即座にPDFを作成できます。
+              </li>
+              <li style="margin-bottom: 0.45rem">
+                <strong>ハザードを重ねる：</strong>設定パネルの「🗂️
+                レイヤー選択」から洪水・津波・高潮・内水・土砂災害・緊急輸送道路・避難施設などを重ね合わせます（属性表記は「コード＋日本語」「日本語のみ」「日英併記」等へ切替可能）。
+              </li>
+              <li>
+                <strong>PDFを保存してコンビニで印刷：</strong
+                >用紙サイズ（A3/A4/B5・縦横6種）と倍率を指定してPDFを保存し、コンビニ各社のマルチコピー機（ネットワークプリント・ネットプリント・スマホアプリ経由等）で実寸印刷します。
+              </li>
+            </ol>
+          </article>
+
+          <!-- 用途別プリセットと個別避難計画・BCP活用 -->
+          <article class="card">
+            <div class="card-header">
+              <span class="badge">個別避難計画 ＆ 事業継続計画（BCP）</span>
+              <h3 class="card-title">
+                用途別の出力範囲プリセット（500m / 1km / 2km / 3km）の選び方
+              </h3>
+            </div>
+            <p class="card-desc" style="margin-bottom: 0.65rem">
+              上部メニューの統合プルダウンおよび
+              <a href="../../dl/">現在地PDF即保存 (/dl/)</a>
+              では、以下の4段階から用途に合わせてワンタップでA3横長PDFを生成できます。
+            </p>
+            <ul style="margin: 0; padding-left: 1.35rem; font-size: 0.92rem">
+              <li style="margin-bottom: 0.4rem">
+                <strong>半径 500m（四方1km・既定値）— 要配慮者の「個別避難計画」・自宅周辺：</strong
+                >高齢者・障がい者等のケアマネジャーやご家族が、自宅から最寄りの指定緊急避難場所までの徒歩・車椅子移動ルートを大判で確認するのに最適です。
+              </li>
+              <li style="margin-bottom: 0.4rem">
+                <strong>半径 1km（四方2km）— 一般避難・町内/学区：</strong
+                >ご家庭の避難計画や町内会・学区単位での避難所・周辺河川の確認に適しています。
+              </li>
+              <li style="margin-bottom: 0.4rem">
+                <strong>半径 2km（四方4km）— 事業所・店舗・福祉施設の「BCP策定」：</strong
+                >事業所周辺の浸水深（1階機器の水没リスクや2階への垂直避難の要否）と周辺河川・避難路を1枚に収め、施設内掲示用マップとして活用できます。
+              </li>
+              <li>
+                <strong>半径 3km（四方6km）— 広域BCP・帰宅困難対策：</strong
+                >従業員の帰宅困難リスクや物資輸送に関わる第1次〜第3次緊急輸送道路（N10）の接続状況を広域で確認できます。
+              </li>
+            </ul>
+          </article>
+
+          <!-- 安全・プライバシー上の注意 -->
+          <article class="card">
+            <div class="card-header">
+              <span class="badge">プライバシー保護 ＆ 防災上の注意</span>
+              <h3 class="card-title">ご利用にあたっての重要な注意事項</h3>
+            </div>
+            <ul style="margin: 0; padding-left: 1.35rem; font-size: 0.92rem">
+              <li style="margin-bottom: 0.4rem">
+                <strong>位置情報の取り扱い：</strong
+                >GPS座標はご利用端末のブラウザ内でのみ処理され、外部サーバーへの送信・記録・保存は一切行いません。なお、位置情報が未許可または取得失敗時はデモ地点（大阪府柏原市・安堂駅周辺）が表示されます。
+              </li>
+              <li style="margin-bottom: 0.4rem">
+                <strong>QRコード・共有URLの座標情報：</strong
+                >出力PDFのQRコードや共有URLには中心座標（<code>lat</code>,
+                <code>lng</code
+                >）が含まれます。ご自宅周辺の地図はSNS等の公開の場には載せず、ご家族・支援者・事業所関係者間でのみ共有してください。
+              </li>
+              <li>
+                <strong>対象外災害・未整備地域の注意：</strong
+                >地震の揺れやすさ・液状化・活断層等は収録対象外です。また雨水出水（内水）浸水想定区域など一部データは未整備の地域があるため、地図上の白抜きは安全を意味しません。必ず各自治体の公式ハザードマップおよび<a
+                  href="../../catalog/sources.html"
+                  >収録データ出典・基準年度一覧</a
+                >もあわせてご確認ください。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section>
+        <h2>How to Use / 基本的な使い方（PC版・スマートフォン版）</h2>
+        <p class="lead">
+          Visual step-by-step instructions for searching hazard layers, inspecting shelter and flood
+          details, saving convenience-store printable PDFs, and sharing re-download QR codes.<br />
+          ハザードレイヤーの検索・重ね合わせ、施設・災害情報の確認、コンビニで印刷できるデジタルハザードマップ（PDF）の保存、および再ダウンロード用QRコード共有の手順図解です。
+        </p>
+
+        <!-- PC版 9ステップ -->
+        <details class="card" open style="margin-bottom: 1rem">
+          <summary style="cursor: pointer; font-weight: 700; font-size: 1.05rem">
+            PC Browser Guide / PCブラウザでの操作手順（9 Steps / 全9ステップ）
+          </summary>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+              gap: 0.85rem;
+              margin-top: 1rem;
+            "
+          >
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./pc/pc-01_toppage-frame.png" target="_blank" rel="noopener">
+                <img
+                  src="./pc/pc-01_toppage-frame.png"
+                  alt="PC Step 1: Top Page and Print Frame"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>1. Top Page &amp; Print Frame / トップ画面と赤枠プレビュー：</strong><br />
+                A red dashed frame matching your selected paper size appears on the map.<br />
+                選択した用紙サイズ・向きに応じた赤い印刷枠が地図上に表示されます。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./pc/pc-02_select-hazard-layers.png" target="_blank" rel="noopener">
+                <img
+                  src="./pc/pc-02_select-hazard-layers.png"
+                  alt="PC Step 2: Search and Overlay Layers"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>2. Search &amp; Overlay Layers / レイヤー検索と全表示：</strong><br />
+                Click Search Layers in Frame to load and overlay representative hazard data.<br />
+                「赤枠内の地域のレイヤーを検索」から代表ハザードデータを一括表示します。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./pc/pc-03_popup-shelter-info.png" target="_blank" rel="noopener">
+                <img
+                  src="./pc/pc-03_popup-shelter-info.png"
+                  alt="PC Step 3: Shelter Details Popup"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>3. Shelter Details / 避難所の詳細確認：</strong><br />
+                Click any evacuation pictogram to view the facility name, type, and address.<br />
+                ピクトグラムをクリックすると指定避難所・緊急避難場所の名称や所在地を確認できます。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./pc/pc-04_popup-flood-depth.png" target="_blank" rel="noopener">
+                <img
+                  src="./pc/pc-04_popup-flood-depth.png"
+                  alt="PC Step 4: Flood Depth Popup"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>4. Flood Depth Rank / 浸水深ランクの確認：</strong><br />
+                Inspect river names and expected inundation depths translated into plain
+                Japanese.<br />
+                河川名や想定浸水深（1階・2階軒下まで浸水等）を日本語で確認できます。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./pc/pc-05_popup-disaster-monument.png" target="_blank" rel="noopener">
+                <img
+                  src="./pc/pc-05_popup-disaster-monument.png"
+                  alt="PC Step 5: Natural Disaster Monument"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>5. Natural Disaster Monuments / 自然災害伝承碑の確認：</strong><br />
+                Review historical disaster records and monument inscriptions near your route.<br />
+                過去の災害履歴や碑文を避難計画の参考にできます。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./pc/pc-06_dl-completed-qr.png" target="_blank" rel="noopener">
+                <img
+                  src="./pc/pc-06_dl-completed-qr.png"
+                  alt="PC Step 6: One-Tap PDF and QR Share"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>6. One-Tap Location PDF (/dl/) / 現在地PDF即保存：</strong><br />
+                Select a radius preset (500m–3km) to auto-save an A3 Landscape PDF.<br />
+                範囲（500m〜3km）を選んでA3横長PDFを自動保存し、QRコードを生成します。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./pc/pc-07_manual-params-input.png" target="_blank" rel="noopener">
+                <img
+                  src="./pc/pc-07_manual-params-input.png"
+                  alt="PC Step 7: Manual Parameter Input"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>7. Manual Parameter Input / パラメータ手動入力：</strong><br />
+                Enter or paste lat/lng/S/R printed on the bottom-right of any map.<br />
+                紙面右下の lat/lng/S/R を入力またはカメラ文字認識で貼り付けます。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./pc/pc-08_manual-params-preview.png" target="_blank" rel="noopener">
+                <img
+                  src="./pc/pc-08_manual-params-preview.png"
+                  alt="PC Step 8: Sync Preview Frame"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>8. Sync Preview Frame / 赤枠プレビュー反映：</strong><br />
+                Instantly syncs the target area (e.g., R=5200m) and layers onto the map frame.<br />
+                指定範囲（例：R=5200m）とハザードレイヤーを赤枠プレビューへ即時同期します。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./pc/pc-09_export-completed-modal.png" target="_blank" rel="noopener">
+                <img
+                  src="./pc/pc-09_export-completed-modal.png"
+                  alt="PC Step 9: Export Completed Modal"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>9. Export &amp; Share Modal / 出力完了と共有モーダル：</strong><br />
+                Download the standalone QR code PNG or copy the direct re-download URL.<br />
+                QRコード画像（PNG）の保存や再ダウンロード用URLのコピーが可能です。
+              </figcaption>
+            </figure>
+          </div>
+        </details>
+
+        <!-- スマホ版 10ステップ -->
+        <details class="card" open style="margin-bottom: 1rem">
+          <summary style="cursor: pointer; font-weight: 700; font-size: 1.05rem">
+            Smartphone Guide (iOS Safari) / スマートフォンでの操作手順（11 Steps / 全11ステップ）
+          </summary>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+              gap: 0.85rem;
+              margin-top: 1rem;
+            "
+          >
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./smartphone/sp-01_toppage-menu.jpg" target="_blank" rel="noopener">
+                <img
+                  src="./smartphone/sp-01_toppage-menu.jpg"
+                  alt="Smartphone Step 1: Top Page and Menu"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>1. Top Page &amp; Menu / トップ画面：</strong><br />
+                One-tap access to 500m GPS search, instant PDF save, or print layout mode.<br />
+                「現在地周辺500m」や「現在地PDF即保存」をワンタップで起動できます。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./smartphone/sp-02_geolocation-prompt.jpg" target="_blank" rel="noopener">
+                <img
+                  src="./smartphone/sp-02_geolocation-prompt.jpg"
+                  alt="Smartphone Step 2: Geolocation Prompt"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>2. Geolocation Permission / 位置情報の許可：</strong><br />
+                GPS coordinates are processed locally in your browser and never sent to any
+                server.<br />
+                位置情報は端末ブラウザ内のみで処理され、外部サーバーへは一切送信されません。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./smartphone/sp-03_drawer-layer-list.jpg" target="_blank" rel="noopener">
+                <img
+                  src="./smartphone/sp-03_drawer-layer-list.jpg"
+                  alt="Smartphone Step 3: Layer Selection"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>3. Layer Selection / レイヤー選択：</strong><br />
+                Toggle all representative layers on/off or zoom directly to any dataset.<br />
+                「全表示」「全解除」や各レイヤーへの個別ズームが可能です。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./smartphone/sp-04_map-floating-export.jpg" target="_blank" rel="noopener">
+                <img
+                  src="./smartphone/sp-04_map-floating-export.jpg"
+                  alt="Smartphone Step 4: Fullscreen Preview"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>4. Fullscreen Preview / 全画面プレビュー：</strong><br />
+                Collapse the drawer to check cross-border hazards and tap the red export button.<br />
+                パネルを折り畳んで市境横断の地図を確認し、左下の赤いボタンから保存します。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./smartphone/sp-05_export-share-modal.jpg" target="_blank" rel="noopener">
+                <img
+                  src="./smartphone/sp-05_export-share-modal.jpg"
+                  alt="Smartphone Step 5: Share QR Code"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>5. Share QR Code / 共有QRコード：</strong><br />
+                Long-press the QR code image to save or copy the URL to share with family.<br />
+                QR画像の長押し保存やURLコピーでご家族・介護関係者と簡単に共有できます。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./smartphone/sp-06_dl-ios-open-pdf.jpg" target="_blank" rel="noopener">
+                <img
+                  src="./smartphone/sp-06_dl-ios-open-pdf.jpg"
+                  alt="Smartphone Step 6: Open PDF in iOS Safari"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>6. Open PDF (/dl/) / /dl/ PDF保存：</strong><br />
+                Tap the red button to open and save the generated PDF in iOS Safari.<br />
+                赤いボタンからiOS標準ビューアでPDFを開き、コンビニ印刷アプリ等へ送れます。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./smartphone/sp-07_dl-share-qr.jpg" target="_blank" rel="noopener">
+                <img
+                  src="./smartphone/sp-07_dl-share-qr.jpg"
+                  alt="Smartphone Step 7: QR Code Sharing"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>7. QR Code Sharing (/dl/) / /dl/ QRコード共有：</strong><br />
+                Displays a scannable QR code that regenerates the exact same map.<br />
+                同じ範囲のPDFを再発行できるQRコードをその場で表示します。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./smartphone/sp-08_dl-redownload-params.jpg" target="_blank" rel="noopener">
+                <img
+                  src="./smartphone/sp-08_dl-redownload-params.jpg"
+                  alt="Smartphone Step 8: Re-Download Parameters"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>8. Re-Download Parameters / パラメータ再発行：</strong><br />
+                Enter coordinates printed on a paper map to regenerate the identical PDF.<br />
+                紙面右下に印字された座標を入力して同じ地図を再生成できます。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./smartphone/sp-09_print-manual-preview.jpg" target="_blank" rel="noopener">
+                <img
+                  src="./smartphone/sp-09_print-manual-preview.jpg"
+                  alt="Smartphone Step 9: Sync Manual Preview"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>9. Sync Manual Preview / 赤枠プレビュー同期：</strong><br />
+                Apply custom coordinates, paper size, and radius directly to the red frame.<br />
+                入力した座標・用紙・範囲を赤枠の地図プレビューへ即座に反映します。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./smartphone/sp-10_print-preview-layers.jpg" target="_blank" rel="noopener">
+                <img
+                  src="./smartphone/sp-10_print-preview-layers.jpg"
+                  alt="Smartphone Step 10: Loaded Layers Check"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>10. Loaded Layers Check / 反映後のレイヤー確認：</strong><br />
+                Representative hazard layers for the previewed area are automatically selected.<br />
+                指定範囲の代表ハザードレイヤーが自動選択された状態で確認できます。
+              </figcaption>
+            </figure>
+            <figure class="mentor-figure" style="margin: 0; max-width: none">
+              <a href="./smartphone/sp-11_ios-download-confirm.jpg" target="_blank" rel="noopener">
+                <img
+                  src="./smartphone/sp-11_ios-download-confirm.jpg"
+                  alt="Smartphone Step 11: Download Confirmation"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>11. Save to Files / 端末へのPDF保存確認：</strong><br />
+                Confirm download in Safari to save the PDF for printing.<br />
+                ダウンロード確認後に「ファイル」へ保存しコンビニ印刷に利用できます。
+              </figcaption>
+            </figure>
+          </div>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <p style="margin: 0 0 0.35rem">
+          <strong>Japan Hazard Map</strong> &mdash; <a href="../../">公式サイト</a> /
+          <a href="https://kentakure.github.io/japanhazardmap/">ミラーサイト</a> /
+          <a href="https://github.com/JapanHazardMap/docs/">GitHub Repository (docs)</a>
+        </p>
+        <p style="margin: 0">&copy; Kenta Tanaka (Kentakure) / Japan Hazard Map Initiative</p>
+      </div>
+    </footer>
+  </body>
+</html>
