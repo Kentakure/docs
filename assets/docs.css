@@ -203,3 +203,104 @@ footer a {
 footer a:hover {
   text-decoration: underline;
 }
+/* Acknowledgments page styles */
+.docs-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 2rem 1.25rem;
+}
+
+.docs-container {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.docs-back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.docs-back-link:hover {
+  text-decoration: underline;
+}
+
+.docs-lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+main.docs-container {
+  padding: 2rem 1.25rem 3.5rem;
+}
+
+.mentor-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.4rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.mentor-card h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0.25rem;
+}
+
+.mentor-role {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  margin: 0.85rem 0;
+}
+
+.photo-grid figure {
+  margin: 0;
+  padding: 0.65rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.photo-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  border: 1px solid #cbd5e1;
+}
+
+.photo-grid figcaption {
+  margin-top: 0.45rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.ref-links {
+  margin-top: 0.75rem;
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.ref-links a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ref-links a:hover {
+  text-decoration: underline;
+}
